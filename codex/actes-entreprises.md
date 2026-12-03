@@ -53,8 +53,8 @@ Lorsque l’un des dés est inférieur ou égal au seuil de compétence et l’a
 * #### **Échec**
 Lorsque les deux dés sont supérieurs au seuil de compétence, l’action échoue. 
 
-* #### **Les Signes du destin**
-Lorsqu’un joueur obtient un **double** (1-1, 2-2, ..., 6-6) sur son jet d'Organe, l’action déclenche un **Signe du destin** (aussi couramment appelé évènement critique), indépendamment de sa réussite ou de son échec. Un signe du destin peux être associé à une réussite ou à un un échec. Dans les deux cas les conséquences ont une influence majeure sur les actions concernées.
+* #### **Les Coups de Fortune**
+Lorsqu’un joueur obtient un **double** (1-1, 2-2, ..., 6-6) sur son jet d'Organe, l’action déclenche un **Coup de la Fortune** (aussi couramment appelé évènement critique), indépendamment de sa réussite ou de son échec. Un signe du destin peux être associé à une réussite ou à un un échec. Dans les deux cas les conséquences ont une influence majeure sur les actions concernées.
 
 ### **IV. Des actions en opposition**
 
