@@ -56,9 +56,9 @@ Lorsque les deux dés sont supérieurs au seuil de compétence, l’action écho
 * #### **Les Signes du destin**
 Lorsqu’un joueur obtient un **double** (1-1, 2-2, ..., 6-6) sur son jet d'Organe, l’action déclenche un **Signe du destin** (aussi couramment appelé évènement critique), indépendamment de sa réussite ou de son échec. Un signe du destin peux être associé à une réussite ou à un un échec. Dans les deux cas les conséquences ont une influence majeure sur les actions concernées.
 
-### **IV. Des actions conflictuelles**
+### **IV. Des actions en opposition**
 
-C'est quand on se fout sur la gueule !!! 
+C'est quand il y a une résistance explicite et intelligente.
 Les niveaux de réussite (Échec, Réussite Partielle, Réussite Complète) dépendent du score obtenu au jet par rapport au seuil calculé. Les résultats croisés des deux protagnistes déterminent les dommages infligés :
 
 * **Table de résolution des actions conflictuelles**
