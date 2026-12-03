@@ -67,18 +67,18 @@ Chaque personnage a engrangé depuis le début de sa vie un certain nombre de co
 
 | Ordre | Jet (1d6) | Métier | Type | Gains Organes | Équipement de départ |
 | --- | --- | --- | --- | --- | --- | 
-| **Bellatores**  | **1–2** | **Miles** *(Chevalier de choc)*  | Art | **[ Option A : Force ]** +1 Foie, +1 Rate **[ Option B : Tactique ]** +1 Foie, +1 Cerveau | Brogne en cuir, lance, épée courte, destrier de combat. |
-| | **3–4** | **Routier / Sergent** |  Art | **[ Option A : Vétéran ]** +2 Foie **[ Option B : Aguerri ]** +1 Foie, +1 Rate | Hache de guerre, bouclier en amande, calotte de fer. |
-| | **5** | **Châtelain / Bailli** |  Savoir | **[ Option A : Meneur ]** +1 Cœur, +1 Cerveau **[ Option B : Administrateur ]** +1 Cerveau, +1 Rate | Sceau du château, cor de guerre, droit de justice. |
-| | **6** | **Viguier / Capitaine** |  Savoir | **[ Option A : Stratège ]** +2 Cerveau **[ Option B : Incorruptible ]** +1 Cerveau, +1 Cœur | Clés de la garnison, registre des redevances. |
-| **Oratores** | **1–2** | **Moine Bâtisseur** | Art | **[ Option A : Charpentier ]** +1 Foie, +1 Rate **[ Option B : Architecte ]** +1 Foie, +1 Cerveau | Outils de taille/charpente, corde à nœuds, bure grossière. |
-| | **3–4** | **Frère Herbiste** | Art | **[ Option A : Apothicaire ]** +1 Rate, +1 Cerveau **[ Option B : Soignant ]** +1 Rate, +1 Cœur | Sacoche de remèdes, mortier, baumes et cautères. |
-| | **5** | **Moine Copiste** | Savoir | **[ Option A : Érudit ]** +2 Cerveau **[ Option B : Enlumineur ]** +1 Cerveau, +1 Rate | Plumes, encre, parchemin, évangéliaire en latin. |
-| | **6** | **Prêtre de Paroisse** | Savoir | **[ Option A : Guide Moral ]** +1 Cœur, +1 Cerveau **[ Option B : Orateur ]** +2 Cœur | Croix de procession, relique mineure, goupillon. |
-| **Laboratores** | **1–2** | **Fèvre / Forgeron** | Art | **[ Option A : Athlète ]** +2 Foie **[ Option B : Orfèvre/Métilleur ]** +1 Foie, +1 Rate | Marteau de forge, tablier en cuir, tenailles. |
-| | **3–4** | **Bûcheron / Défricheur** | Art | **[ Option A : Robuste ]** +1 Foie, +1 Rate **[ Option B : Ténace ]** +1 Foie, +1 Cœur | Grande hache d'abattage, pieu ferré, pierre à aiguiser. |
-| | **5** | **Intendant Domanial** | Savoir | **[ Option A : Comptable ]** +2 Cerveau **[ Option B : Régisseur ]** +1 Cerveau, +1 Foie | Tablettes de cire, clés des granges, livre de comptes. |
-| | **6** | **Colporteur / Marchand** | Savoir | **[ Option A : Charismatique ]** +1 Cœur, +1 Cerveau **[ Option B : Voyageur ]** +1 Cœur, +1 Rate | Mule de somme, balance de précision, bourse de deniers. |
+| **Bellatores**  | **1–2** | **Miles** *(Troupe de choc)*  | Art | - **Force** +1 Foie +1 Rate <br> - **Tactique** +1 Foie, +1 Cerveau | Brogne en cuir, lance, épée courte, destrier de combat. |
+| | **3–4** | **Routier / Sergent** |  Art | - ** Vétéran** +2 Foie  <br> - **Aguerri** +1 Foie, +1 Rate | Hache de guerre, bouclier en amande, calotte de fer. |
+| | **5** | **Châtelain / Bailli** |  Savoir | - **Meneur** +1 Cœur +1 Cerveau <br> - **Administrateur** +1 Cerveau, +1 Rate | Sceau du château, cor de guerre, droit de justice. |
+| | **6** | **Viguier / Capitaine** |  Savoir | - **Stratège** +2 Cerveau <br> - **Incorruptible** +1 Cerveau, +1 Cœur | Clés de la garnison, registre des redevances. |
+| **Oratores** | **1–2** | **Moine Bâtisseur** | Art | - **Charpentier** +1 Foie, +1 Rate <br> - **Architecte** +1 Foie, +1 Cerveau | Outils de taille/charpente, corde à nœuds, bure grossière. |
+| | **3–4** | **Frère Herbiste** | Art | - **Apothicaire** +1 Rate, +1 Cerveau <br> - **Soignant** +1 Rate, +1 Cœur | Sacoche de remèdes, mortier, baumes et cautères. |
+| | **5** | **Moine Copiste** | Savoir | - **Érudit** +2 Cerveau <br> - **Enlumineur** +1 Cerveau, +1 Rate | Plumes, encre, parchemin, évangéliaire en latin. |
+| | **6** | **Prêtre de Paroisse** | Savoir | - **Guide Moral** +1 Cœur, +1 Cerveau <br> - **Orateur** +2 Cœur | Croix de procession, relique mineure, goupillon. |
+| **Laboratores** | **1–2** | **Fèvre / Forgeron** | Art | - **Athlète** +2 Foie <br> - **Orfèvre/Métilleur** +1 Foie, +1 Rate | Marteau de forge, tablier en cuir, tenailles. |
+| | **3–4** | **Bûcheron / Défricheur** | Art | - **Robuste** +1 Foie, +1 Rate <br> - **Ténace** +1 Foie, +1 Cœur | Grande hache d'abattage, pieu ferré, pierre à aiguiser. |
+| | **5** | **Intendant Domanial** | Savoir | - **Comptable** +2 Cerveau <br> - **Régisseur** +1 Cerveau, +1 Foie | Tablettes de cire, clés des granges, livre de comptes. |
+| | **6** | **Colporteur / Marchand** | Savoir | - **Charismatique** +1 Cœur, +1 Cerveau <br> - **Voyageur** +1 Cœur, +1 Rate | Mule de somme, balance de précision, bourse de deniers. |
 
 ### Le « Destin Contrarié »   
 
