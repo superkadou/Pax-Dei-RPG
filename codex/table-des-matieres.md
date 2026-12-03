@@ -21,7 +21,7 @@
 * ### [L'Ordre des Faits pour Créer un Brave](https://github.com/superkadou/sous-les-cendres-RPG/blob/main/codex/creation-personnage.md)
 * ### [Chronique d'un Hardi : "Aldebert le simplet"](https://github.com/superkadou/sous-les-cendres-RPG/blob/main/codex/exemple-aldebert.md)
 
-## Livre troisième : Les Secrets du Maistre Conteur
+## Livre troisième : Les Secrets du Maistre des contes
 * ### [De l'Art d'Inuenter & de Tisser les Intrigues](https://github.com/superkadou/sous-les-cendres-RPG/blob/main/codex/regles-MJ-guide.md)
 * ### [De la Conduite des Compagnons & de l'Entente à Table](https://github.com/superkadou/sous-les-cendres-RPG/blob/main/codex/regles-MJ-guide.md)
 * ### [De l'Ajustement des Loys & de l'Arbitrage](https://github.com/superkadou/sous-les-cendres-RPG/blob/main/codex/regles-MJ-guide.md#iii-de-lajustement-des-loys--de-larbitrage)
