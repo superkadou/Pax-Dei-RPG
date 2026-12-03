@@ -44,8 +44,8 @@ Les niveaux de réussite (Échec, Réussite Partielle, Réussite Complète) dép
 ---
 ### **Exemple de Combat**
 Protagonistes :
-- Gaucher (Bellatores) : Foie 5, Rate 3. Vocation : 2.
-- Giles (Laboratores) : Foie 2, Rate 4. Vocation : 3.
+- Gaucher (Bellatores) : Foie 5, Vocation : 2.
+- Giles (Laboratores) : Foie 2, Vocation : 3.
 
 Détermination de l'Ascendant
 Gaucher est un Bellatores qui affronte un non-pair (Laboratores). Gaucher obtient automatiquement l'Ascendant pour toute la durée du combat.  
