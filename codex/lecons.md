@@ -36,8 +36,6 @@ Au moment du bilan, chaque protagoniste peut recueillir des Leçons selon les so
 * **Tour des Louanges** : Les joueurs saluent un moment fort, une réplique ou un choix d'un camarade ; un protagoniste ne peut recevoir qu'**1 Leçon via les Louanges** par bilan). En complément, le **Maistre conteur** peut accorder **1 Leçon** — ou affiner le dé d'Aloi — pour récompenser une scène mémorable, une attitude particulièrement juste ou une épreuve âprement traversée.
 * **Tour des Vœux** : Les joueurs expriment ce qu'ils souhaitent voir, explorer ou affronter par la suite. Les Vœux n'octroient aucune Leçon immédiate, mais guident le **Maistre conteur** dans la préparation des épreuves à venir.
 
----
-
 #### **Nuancier des dés d'Aloi**
 
 Plus le dé possède de faces, plus l'Aloi est ouvert ou élevé ; moins il a de faces, plus l'Aloi est bas et **tranchant** :
