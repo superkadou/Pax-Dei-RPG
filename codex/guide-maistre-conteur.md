@@ -1,6 +1,6 @@
 ### I. De l'Art d'Inuenter & de Tisser les Intrigues
 
-Le Maistre du Jeu est le grand architecte des songes. Son rôle n'est point de dicter un chemin, mais de disposer des jalons sur lesquels les pas des joueurs viendront bâtir une chronique.
+Le Maistre du conte est le grand architecte des songes. Son rôle n'est point de dicter un chemin, mais de disposer des jalons sur lesquels les pas des joueurs viendront bâtir une chronique.
 
 *   **La Structure du Conte :** Toute bonne geste se décline en trois actes. L'**Ouverture** doit frapper les esprits par un péril ou une énigme. Le **Développement** est un entrelacs de rencontres et de lieux (abbayes sombres, forêts hostiles, foires grouillantes) où le danger côtoie l'opportunité. Enfin, le **Climax** est l'heure de vérité où le sort bascule.
 *   **Les Ames du Monde :** Peuples et PNJ ne sont point de simples silhouettes. Donnez-leur un désir (l'or, la foi, la vengeance) et une faiblesse. Un monde vivant est un monde où chaque personnage a son propre agenda, indépendant de celui des héros.
