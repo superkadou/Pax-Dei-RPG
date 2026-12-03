@@ -33,7 +33,7 @@ Le niveau d'Opulence nécessaire pour pouvoir acheter un objet sans perdre de ni
 
 ### Quelques exemples d'attributs 
 
-| Attribut | Coût | Effet |
+| Attribut | Points | Effet |
 | --- | --- | --- |
 | Affutée | 2 | N'occasionne jamais d'Estours |
 | Lourde(n) | n+1 | Ignore n niveau de Resistant |
