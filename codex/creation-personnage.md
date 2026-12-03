@@ -35,7 +35,7 @@ La Saison fixe l'Humeur Dominante. Le Moment du jour apporte une nuance humorale
 ###  La Vocation  
 Chaque personnage a engrangé depuis le début de sa vie un certain nombre de compétences lors de l'apprentissage et la pratique de son métier. Les vocations se divisent en deux grandes familles :  
 
-| Jet (1d6) | Vocation | Description | Bonus Organes (+3) | 
+| Jet (1d6) | Vocation | Description | Bonus | 
 | --- | --- | --- | --- | 
 | **Pair** | **Arts** | métiers manuels ou sociaux, basés sur la pratique | **Foie** & **Rate**  | 
 | **Impair** | **Savoirs** | métiers intellectuels, basés sur la connaissance | **Cerveau** & **Coeur**  | 
@@ -87,17 +87,21 @@ Sa Vocation représente son inclinaison naturelle, son talent brut ou son aspira
 
 2. L'Amertume et la Résignation  
 Pour illustrer cette frustration sociale, le personnage gagne immédiatement un bonus permanent de +2 dans sa réserves d'Humeurs :
-- L'Amertume :  Le personnage est hanté par ce qu'il aurait dû être. Il est sombre, attentif, observateur et porte un regard critique sur le monde. Changement humeur dominante autorise pour : Biliaire 
-- La Résignation :  Le personnage a accepté son sort avec stoïcisme. Rien ne le déstabilise, il fait ce qu'il a à faire sans faillir.  Changement humeur dominante autorisé pour : Phlegmatique
+- L'Amertume :  Le personnage est hanté par ce qu'il aurait dû être. Il est sombre, attentif, observateur et porte un regard critique sur le monde. Changement humeur dominante : Biliaire 
+- La Résignation :  Le personnage a accepté son sort avec stoïcisme. Rien ne le déstabilise, il fait ce qu'il a à faire sans faillir.  Changement humeur dominante : Phlegmatique
 
 ### Humeur  
 Le score d'humeur est égal au score d'organe maximal, auquel viens se rejouter les differents bonus.  
 
 ### Le libre arbitre
 Si la naissance et la condition façonnent l'homme, son libre arbitre lui appartient néanmoins.
-Avant de finaliser sa fiche, le joueur a le droit d'enlever 1 point dans un Organe de son choix pour le placer dans un autre Organe, sous réserve des deux contraintes suivantes :
-- Le plancher de 1 : Aucun Organe ne peut descendre en dessous de 1/6.
-- Le plafond de 6 : Aucun Organe ne peut dépasser 6/6.
+Avant de finaliser sa fiche, le joueur a le droit d'enlever 1 point dans une caractéristique de son choix pour le placer dans une autre caractéristique, sous réserve des deux contraintes suivantes :
+- Le plancher de 1 : Aucune caractéristique ne peut descendre en dessous de 1.
+- Le plafond de 6 : Aucune caractéristique ne peux dépasser 6.
+
+### Alternative
+
+Le Maistre conteur peux tout à fait accepter que ses joueurs qui le désirent choisissent dans les tables de créations plutôt que tirer les dés. Il est seul Maistre à bord de sa geste après tout.
 
 ### Le nom
 
