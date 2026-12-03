@@ -24,7 +24,7 @@
 ## Livre troisième : Les Secrets du Maistre des contes
 * ### [De l'Art d'Inuenter & de Tisser les Intrigues](https://github.com/superkadou/sous-les-cendres-RPG/blob/main/codex/regles-MJ-guide.md)
 * ### [De la Conduite des Compagnons & de l'Entente à Table](https://github.com/superkadou/sous-les-cendres-RPG/blob/main/codex/regles-MJ-guide.md)
-* ### [De l'Ajustement des Loys & de l'Arbitrage](https://github.com/superkadou/sous-les-cendres-RPG/blob/main/codex/regles-MJ-guide.md#iii-de-lajustement-des-loys--de-larbitrage)
+* ### [De l'Ajustement des Loys & de l'Arbitrage](https://github.com/superkadou/sous-les-cendres-RPG/blob/main/codex/regles-MJ-guide.md)
 
 ## Livre quatrième : L'Escrit des Diverses Créatures
 * ### [Des Ennemys du Commun & Malandrins](https://github.com/superkadou/sous-les-cendres-RPG/blob/main/assets/bestiaire-profane.md)  
