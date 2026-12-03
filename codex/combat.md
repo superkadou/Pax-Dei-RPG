@@ -65,8 +65,8 @@ Assaut 2 :
 - Giles fait un coup d'éclat improbable et obtient 1 + 2 ! Ses deux dés sont inférieurs ou égaux à son seuil (2) => Réussite Complète.
   
 Résultat initial : Neutralisation (Réussite Complète vs Réussite Complète => 0 Touches).  
-Utilisation de l'Ascendant : Gaucher refuse ce statu quo. Il décide de faire jouer son Ascendant et relance l'un de ses dés.  
-Nouvelle relance : Son dé passe de 2 à 6. Il tombe alors en Réussite partielle. Devant accepter ce résultat, la confrontation deviens Réussite Partielle vs Réussite Complète : Gaucher subit 1 Touche ! (Son excès de confiance s'est retourné contre lui).
+- Utilisation de l'Ascendant : Gaucher refuse ce statu quo. Il décide de faire jouer son Ascendant et relance l'un de ses dés.  
+- Relance : son dé passe de 2 à 6. Il tombe alors en Réussite partielle. Devant accepter ce résultat, la confrontation deviens Réussite Partielle vs Réussite Complète : Gaucher subit 1 Touche ! (Son excès de confiance s'est retourné contre lui).
 
 ---
 ### 3. **Combat contre des adversaires multiples**
