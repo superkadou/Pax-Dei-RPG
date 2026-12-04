@@ -21,7 +21,7 @@ Avant, et uniquement avant, d'effectuer un jet d'Organe ou de Vocation, le joueu
 
 Dans le *Ieu de Paroles* Pax Dei, la progression des caractéristiques est volontairement lente. La puissance des personnages repose avant tout sur l'usage tactique des Humeurs, l'engagement des Leçons en jeu et l'acquisition du matériel.
 
-Une et une seule fois par session, sur indication du maistre conteur, one peux faire progresser une caractéristique (Organe, Vocation ou Humeur) de sa valeur actuelle **n** à **n+1**. Pour cela il faut aloers dépenser un **nombre de Leçons** égal à **n+1** . Attention, on parle bien d'un nombre de Leçons et non de la somme de leurs Aloi.
+Une et une seule fois par session, sur indication du Maistre conteur, one peux faire progresser une caractéristique : un Organe, la Vocation, la Virtus ou les Humeurs de sa valeur actuelle **n** à **n+1**. Pour cela il faut alors dépenser un **nombre de Leçons** égal à **n+1** quels que soient leur Aloi par ailleurs. Attention, on parle bien d'un nombre de Leçons et non de la somme de leurs Aloi.
 
 ---
 
