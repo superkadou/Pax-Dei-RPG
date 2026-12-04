@@ -32,7 +32,7 @@ Les Leçons ne s'inscrivent pas à chaud au cœur de l'action : elles se cristal
 Au moment du bilan, chaque protagoniste peut recueillir des Leçons selon les sources suivantes, dont l'**Aloi** est tiré sur un dé unique (**`1dX`**) selon le nuancier :
 
 * **Résumé des Acquets de savoir** : Chaque joueur résume en quelques phrases ce que son protagoniste a éprouvé, compris ou retenu durant l'épisode. Il gagne **1 Leçon** (par défaut sur **1d6**, le hasard brut du vécu).
-* **Coup de Fortune** : Tout jet critique marquant de la période — qu'il s'agisse d'une **réussite critique** ou d'un **échec critique** lourd de sens — accorde **1 Leçon sur 1d4** (limité à une Leçon de critique par période et par protagoniste).
+* **Coup de Fortune** : Tout jet critique naturel (ie sans dépense de Leçon ou Humeur) marquant de la période — qu'il s'agisse d'une **réussite critique** ou d'un **échec critique** lourd de sens — accorde **1 Leçon sur 1d4** (limité à une Leçon de critique par période et par protagoniste).  
 * **Tour des Louanges** : Les joueurs saluent un moment fort, une réplique ou un choix d'un camarade ; un protagoniste ne peut recevoir qu'**1 Leçon via les Louanges** par bilan). En complément, le **Maistre conteur** peut accorder **1 Leçon** — ou affiner le dé d'Aloi — pour récompenser une scène mémorable, une attitude particulièrement juste ou une épreuve âprement traversée.
 * **Tour des Vœux** : Les joueurs expriment ce qu'ils souhaitent voir, explorer ou affronter par la suite. Les Vœux n'octroient aucune Leçon immédiate, mais guident le **Maistre conteur** dans la préparation des épreuves à venir.
 
