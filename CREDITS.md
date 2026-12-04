@@ -6,8 +6,8 @@ Ce projet est l'œuvre de **superkadou**.
 
 ### Crédits
 
-* **Conception & Écriture :** superkadou, avec l'assistance de modèles d'IA générative (*Mistral* et *Gemini*).
-* **Identité Visuelle :** Illustrations réalisées par l'auteur en collaboration avec des outils d'IA générative (*Grok*, *Gemini* et *ChatGPT*), suivant la direction artistique **« Scriptorium du XIᵉ siècle »**.
+* **Conception & Écriture :** superkadou, mise en forme avec l'assistance de modèles d'IA générative.
+* **Identité Visuelle :** Illustrations réalisées par l'auteur en collaboration avec des outils d'IA générative.
 
 ---
 
