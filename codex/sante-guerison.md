@@ -21,13 +21,32 @@ Membre brisé, hémorragie grave, choc vagal, le protagoniste s'effondre.
 
 ### **2. Récupération**
 
+
 #### **2.1 Combat physique**  
 Les Estours se soignent automatiquement après un repos d'une durée égale au score de Virtus en minutes.
 Les Plies se guérissent à raison de score de Rate par vingt-quatre heures de repos sans combat. 
 La guérison naturelle des Grièves blessures avance au rythme d'une blessure par semaine sans effort physique important et nécessite des soins pour éviter les complications.
 
-#### **2.2 Jouste sociale**  
+#### **2.2 Second souffle**  
+Une fois par jour, un combattant peux faire appel a son second souffle. Il effectue alors un jet de Rate difficulté XX. En cas de réussite, il "efface" tout ou partie de ses Estours en fonction du niveau de réussite.
+
+| Degré de réussite | Récupération |
+| --- | --- | 
+| Réussite partielle | Rate/2 arrondie au supérieur | 
+| Réussite complète | Rate | 
+| Réussite critique | Rate +1 | 
+
+#### **2.3 Jouste sociale**  
 Un repos d'une durée égale au score de Virtus en heures suffit à récupérer les Estours et Plies infligées par la confrontation.
+
+#### **2.4 Clareté de l'esprit**  
+Une fois par jour, un participant a une jouste sociale peux clarifier son esprit . Il effectue alors un jet de Coeur difficulté XX. En cas de réussite, il "efface" tout ou partie de ses Estours en fonction du niveau de réussite.
+
+| Degré de réussite | Récupération |
+| --- | --- | 
+| Réussite partielle | Coeur/2 arrondie au supérieur | 
+| Réussite complète | Coeur | 
+| Réussite critique | Coeur +1 |
 
 ### **4. Guérison**
 
