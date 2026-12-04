@@ -34,8 +34,9 @@ Le seuil de difficulté pour une action non conflictuelle est calculée comme su
 | **Héroïque** | -5 | 
 | **Légendaire** | -7 |
 
+Bien evidemment le Maistre conteur a toute lattitude pour accorder le bonus ou mauls qui lui semble adapté. Il est même tout à fait possible d'accorder une bonus partiel (ie a un seul dé du test) pour récompenser une description particulièrement éloquente ou ingénieuse.
 
-### **III. De la Réussite et des échecs**
+### **III. De la réussite et des échecs**
 Pour tenter une action, le joueur lance **2D6** et compare chaque dé au seuil de difficulté :
 - Si **les deux dés sont inférieurs ou égaux** au seuil de difficulté, c’est une **réussite complète**.
 - Si **un dé est inférieur ou égal et l’autre supérieur** au seuil de difficulté, c’est une **réussite partielle**.
