@@ -15,7 +15,6 @@ Ce projet est l'œuvre de **superkadou**.
 
 * **Aux PL** pour plusieurs décennies d'amitié, de bonne humeur, de jeu et d'inspiration.
 * **À LionJDR** pour plusieurs décennies d'amitié, de bonne humeur et de jeu.
-* **Aux Forgeurs de Légendes** pour leur accueil chaleureux, leur bienveillance et leurs retours et constructifs.
 
 ---
 
