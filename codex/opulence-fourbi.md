@@ -109,3 +109,13 @@ Ce matériel sert à **rendre possibles les actions de métier/soin/voyage** et 
 | **Mule de bât / Cheval de trait ou de selle (roussin)** | Qualité | `2` | `3` | *Endurant (1)* + *Porteur (1)* *(porte charges lourdes et accélère les étapes)* | Toléré / Protégé (bête de somme protégée par la *Pax Dei*) |
 | **Destrier / Cheval de guerre dressé (avec selle et harnais)** | Ouvrage de Maître *(ou Légendaire)* | `3` *(ou `4`)* | `4` *(ou `5`)* | *Brutal (2 pts)* *(en charge)* + *Équilibré / Dressé (1 pt)* | Haut statut (*Bellatores* / *Vavasseur+* ; signe de rang seigneurial) |
 | **Reliquaire, psautier enluminé ou livre de médecine** | Ouvrage de Maître / Relique | `3` *(ou unique)* | `4` *(ou quête)* | *Béni (2 pts)* + *Distingué (1 pt)* *(soutient les jets de Verbe, apaise les Humeurs ou protège un serment)* | Sacré / Inviolable sous la *Pax Dei* |
+| **Hardes de bure, besace, outre usée** | Improvisé | `0` | `0` | *Aucun (0)* *(protection sommaire contre le froid et l'humidité)* | Tolérée (indigent, errant, pèlerin pauvre) |
+| **Vêtements de travail / Tunique de chanvre ou laine** | Commun | `1` | `2` | *Équilibrée (1)* *(souple, adaptée aux tâches quotidiennes)* | Tolérée (*Laboratores*, paysans, domestiques) |
+| **Manteau de laine épaisse / Capuchon de voyage** | Commun | `1` | `2` | *Robuste (1)* *(résiste aux intempéries sur la route)* | Tolérée (voyageurs, bergers, gardes) |
+| **Pierre à feu, amadou et lanterne à corne / torche** | Commun | `1` | `2` | *Fiable (1)* *(éclaire ou allume un feu sans jet)* | Tolérée (voyageur, veilleur) |
+| **Âne ou mulet de bât (avec bât et sacoches)** | Commun | `1` | `2` | *Endurant (1)* *(porte charges et vivres sur les chemins)* | Protégée / Tolérée (bête de somme protégée par la *Pax Dei*) |
+| **Habits de bourgeois, d'artisan aisé ou de clerc** | Qualité | `2` | `3` | *Distingué (1)* + *Équilibrée (1)* *(soigné, inspire le respect en bourg ou paroisse)* | Surveillée / Respectée (*Oratores*, bourgeois, maîtres) |
+| **Écritoire, parchemins, encre de galle & sceau** | Qualité | `2` | `3` | *Spécialisé (1)* + *Distingué (1)* *(rédaction de chartes, lettres, sauf-conduits)* | Haut statut (*Oratores*, baillis, prévôts) |
+| **Roussin / Cheval de selle ou de trait** | Qualité | `2` | `3` | *Endurant (1)* + *Équilibrée (1)* *(monture fiable pour le voyage et la charge)* | Tolérée / Protégée (bête de somme protégée par la *Pax Dei*) |
+| **Manteau fourré / Vêtements de grand apparat** | Ouvrage de Maître | `3` | `4` | *Distingué (2 pts)* + *Robuste (1 pt)* *(grand prestige social et protection hivernale)* | Haut statut (*Vavasseurs*, seigneurs, prélats) |
+
