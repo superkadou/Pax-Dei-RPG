@@ -48,16 +48,6 @@
 ---
 TODO
 
-5. Bestiaire (10–20 pages)
-(Si ton jeu inclut des combats ou des créatures.)
-Créatures Typiques :
-Stats bloc (PV, attaque, défense, capacités spéciales).
-Comportement, tactiques, lore.
-Exemples :
-Loup-garou, dragon, spectre, bandits, animaux…
-Création de Monstres :
-Template pour inventer ses propres ennemis.
-
 6. Monde et Contexte (15–25 pages)
 Lieux Emblématiques :
 Villes, donjons, forêts maudites…
@@ -67,16 +57,9 @@ Villes, donjons, forêts maudites…
 (Références utiles en jeu.)
 Tables de Résumé :
 Récapitulatif des jets de dés, seuils, modificateurs.
-Fiches Prêtes-à-Photocopier :
-Fiches de personnage vierges, feuilles de PNJ.
-Lexique : Termes spécifiques au jeu.
 Bibliographie/Inspirations :
 Livres, films, jeux vidéo pour s’imprégner de l’ambiance.
 
-
-9. Index (2–5 pages)
-(Indispensable pour un livre de +100 pages.)
-Liste alphabétique des termes, règles, noms propres.
 
 
 
