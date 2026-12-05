@@ -1,5 +1,3 @@
-# Pax Dei
-### Un Ieu de Paroles dans un monde où les cendres du passé nourrissent les récits du présent.
 # Codex des règles
 ## Prologue
 * ### [Saluations & Bienuignance](https://github.com/superkadou/sous-les-cendres-RPG/blob/main/codex/prologue.md)
@@ -27,10 +25,10 @@
 * ### [De l'Ajustement des Loys & de l'Arbitrage](https://github.com/superkadou/sous-les-cendres-RPG/blob/main/codex/regles-MJ-guide.md)
 
 ## Livre quatrième : L'Escrit des Diverses Créatures
-* ### [Des Ennemys du Commun & Malandrins](https://github.com/superkadou/sous-les-cendres-RPG/blob/main/assets/bestiaire-profane.md)  
-* ### [Des Bestes Sauuages](https://github.com/superkadou/sous-les-cendres-RPG/blob/main/assets/bestiaire.md)
-* ### [Des Grands Fléaux & Puissants Tyrans](https://github.com/superkadou/sous-les-cendres-RPG/blob/main/assets/bestiaire-unique.md) 
-* ### De l'Art de Façonner ses Propres Aduersaires
+* ### [Des Ennemys du Commun & Malandrins](https://github.com/superkadou/Pax-Dei-RPG/blob/main/codex/bestiaire.md)  
+* ### [Des Bestes Sauuages](https://github.com/superkadou/Pax-Dei-RPG/blob/main/codex/bestiaire.md)
+* ### [Des Grands Fléaux & Puissants Tyrans](https://github.com/superkadou/Pax-Dei-RPG/blob/main/codex/bestiaire.md) 
+* ### [De l'Art de Façonner ses Propres Aduersaires](https://github.com/superkadou/Pax-Dei-RPG/blob/main/codex/bestiaire.md)
 
 ## Livre cinquième : Gestes, Quêtes et Haulx Faicts
 * ### [De l'Errance, Voyages & Descouuertes](https://github.com/superkadou/sous-les-cendres-RPG/blob/main/codex/voyage.md)
@@ -40,6 +38,7 @@
 
 ## Livre sixième : L’Escrit des Additions
 * ### "Le pense bête du Maistre Conteur"
+* ### [Table des mots](https://github.com/superkadou/Pax-Dei-RPG/blob/main/codex/glossaire.md)
   
 ## Livre septième : Des Parchemins Vierges pour la Mémoire des Faicts
 * ### [Bellatores](https://github.com/superkadou/sous-les-cendres-RPG/blob/main/assets/Cendres_bellatores-v0.12.png)
