@@ -1,7 +1,7 @@
 ## Opulence
 
 | Niveau | Nom | Description du Niveau de Vie | 
-| --- | --- | --- | --- |
+| --- | --- | --- |
 | 0 | Indigent | "Errant, mendiant ou banni. Sans aucune protection seigneuriale." | 
 | 1 | Manant | Serf attaché à une terre ou vilain libre mais pauvre. Vit de la glane |  
 | 2 | Artisan / Tenancier | Possède son atelier ou une tenure solide. Paye son cens mais vit bien | 
