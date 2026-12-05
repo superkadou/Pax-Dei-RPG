@@ -27,12 +27,12 @@ Un objet ne peux pas avoir plus d'attribut que sa qualité.
 
 | Niveau | Points d’Attributs | Opulence | Description | Exemples d’Objets |
 | --- | --- | --- | --- | --- |
-| Improvisé | 0 | 1 | Objet de fortune, automatiquement Emoussé | Branche, couteau rouillé |
+| Improvisé | 0 | 0 | Objet de fortune, automatiquement Emoussé | Branche, couteau rouillé |
 | Commun | 1 | 1 | Objet basique | Épée standard, bouclier en bois, gambison |
-| Qualité | 2 | 1 | Objet bien conçu | Épée forgée, armure en cuir renforcé |
-| Mastercraft | 3 | 1  | Objet maître | Épée damassée, cotte de mailles |
-| Légendaire | 4 | 1 | Objet exceptionnel | Épée des rois, armure runique |
-| Relique | Attribut unique |  1 | Objet mythique | Artefact maudit, arme divine |
+| Qualité | 2 | 2 | Objet bien conçu | Épée forgée, armure en cuir renforcé |
+| Mastercraft | 3 | 3  | Objet maître | Épée damassée, cotte de mailles |
+| Légendaire | 4 | 5 | Objet exceptionnel | Épée des rois, armure runique |
+| Relique | Attribut unique | 6 | Objet mythique | Artefact maudit, arme divine |
 
 Le niveau d'Opulence nécessaire pour pouvoir acheter un objet sans perdre de niveau est Points d'attributs +1, sauf pour les objets improvises qui ne coutent rien.  
 
@@ -110,8 +110,8 @@ Ce matériel sert à **rendre possibles les actions de métier/soin/voyage** et 
 | **Outils de forgeron / charpentier / serrurier** | Qualité | `2` | `3` | *Spécialisé (1)* + *Robuste (1)* *(nécessaire pour forger, réparer le fer ou forcer une serrure)* | Toléré en atelier (suspect hors d'un bourg pour les crochets) |
 | **Écritoire, parchemins, encre de galle & sceau** | Qualité | `2` | `3` | *Spécialisé (1)* + *Distingué (1)* *(permet de rédiger chartes, lettres ou sauf-conduits)* | Haut statut (*Oratores*, baillis, prévôts) |
 | **Mule de bât / Cheval de trait ou de selle (roussin)** | Qualité | `2` | `3` | *Endurant (1)* + *Porteur (1)* *(porte charges lourdes et accélère les étapes)* | Toléré / Protégé (bête de somme protégée par la *Pax Dei*) |
-| **Destrier / Cheval de guerre dressé (avec selle et harnais)** | Ouvrage de Maître *(ou Légendaire)* | `3` *(ou `4`)* | `4` *(ou `5`)* | *Brutal (2 pts)* *(en charge)* + *Équilibré / Dressé (1 pt)* | Haut statut (*Bellatores* / *Vavasseur+* ; signe de rang seigneurial) |
-| **Reliquaire, psautier enluminé ou livre de médecine** | Ouvrage de Maître / Relique | `3` *(ou unique)* | `4` *(ou quête)* | *Béni (2 pts)* + *Distingué (1 pt)* *(soutient les jets de Verbe, apaise les Humeurs ou protège un serment)* | Sacré / Inviolable sous la *Pax Dei* |
+| **Destrier / Cheval de guerre dressé (avec selle et harnais)** | Ouvrage de Maître *(ou Légendaire)* | `3`  | `4`  | *Brutal (2 pts)* *(en charge)* + *Équilibré / Dressé (1 pt)* | Haut statut (*Bellatores* / *Vavasseur+* ; signe de rang seigneurial) |
+| **Reliquaire, psautier enluminé ou livre de médecine** | Ouvrage de Maître / Relique | `3`  | `4` | *Béni (2 pts)* + *Distingué (1 pt)* *(soutient les jets de Verbe, apaise les Humeurs ou protège un serment)* | Sacré / Inviolable sous la *Pax Dei* |
 | **Hardes de bure, besace, outre usée** | Improvisé | `0` | `0` | *Aucun (0)* *(protection sommaire contre le froid et l'humidité)* | Tolérée (indigent, errant, pèlerin pauvre) |
 | **Vêtements de travail / Tunique de chanvre ou laine** | Commun | `1` | `2` | *Équilibrée (1)* *(souple, adaptée aux tâches quotidiennes)* | Tolérée (*Laboratores*, paysans, domestiques) |
 | **Manteau de laine épaisse / Capuchon de voyage** | Commun | `1` | `2` | *Robuste (1)* *(résiste aux intempéries sur la route)* | Tolérée (voyageurs, bergers, gardes) |
