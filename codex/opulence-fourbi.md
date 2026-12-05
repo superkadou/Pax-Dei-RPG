@@ -40,17 +40,17 @@ Le niveau d'Opulence nécessaire pour pouvoir acheter un objet sans perdre de ni
 
 | Attribut | Points | Effet |
 | --- | --- | --- |
-| Affutée | 2 | N'occasionne jamais d'Estours |
+| Affutée | 2 | N'occasionne que des Plies |
 | Lourde(n) | n+1 | Ignore n niveau de Resistant |
 | Attrition(n) | n+1 | ???? | 
 | Résistante(n) | n+1 | Absorbe n Touches/Assaut |
 | Brutale | 2 | Inflige +1 Touche |
 | Équilibrée | 1 | Ignore les malus de Virtus |
-| Emoussée | 0 | Ne peux occasionner que des plaies légères | 
+| Emoussée | 0 | N'occasionne que des Estours | 
 | Mastercraft(n) | n+1 | +n au seuil de compétence |
 | Béni | 2 | permet de relancer un D par scene au prix de 1 point d'Humeur |
 | Maudit | 2 | Doit dépenser 1 point d'Humeur ou subir -1 au seuil de combat pour le combat |
-| Allonge |  1 |  | 
+| Allonge |  1 | Permet au choix de retrancher ou ajouter une Touche à une passe d'arme. | 
 | Spécialisé  |  1 | Rend possible une tâche technique exigeante (recoudre une plaie, forger une lame, dresser un acte, crocheter une serrure). Sans lui, l'action est impossible ou subit un lourd malus. | 
 | Rustique |  1 | L'objet résiste à l'usure, aux intempéries ou à une fausse manœuvre (ignore un premier revers matériel ou *Attrition*) | 
 | Porteur |  1 | Pour une monture ou un attelage, permet de transporter le ravitaillement et le fourbi de plusieurs compagnons sans épuiser les *Humeurs* (fatigue) en voyage | 
