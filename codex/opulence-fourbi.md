@@ -1,16 +1,21 @@
 ## Opulence
 
-| Niveau | Nom | Description du Niveau de Vie | Avantages en Jeu |
+| Niveau | Nom | Description du Niveau de Vie | 
 | --- | --- | --- | --- |
-| 0 | Indigent | "Errant, mendiant ou banni. Sans aucune protection seigneuriale." | Invisibilité : Se fond dans la crasse des villes et des camps | 
-| 1 | Manant | Serf attaché à une terre ou vilain libre mais pauvre. Vit de la glane | Réseau : Connaît les sentiers cachés et les secrets du terroir | 
-| 2 | Artisan / Tenancier | Possède son atelier ou une tenure solide. Paye son cens mais vit bien | Équipement : Accès aux outils et forge de qualité standard | 
-| 3 | Vavasseur | Petit noble ou franc-alleu. Possède une maison forte et quelques terres | Statut : Peut porter l'épée et monter à cheval en public | 
-| 4 | Châtelain | Seigneur d'une motte ou d'un château. Commande à une troupe de vassaux | Autorité : Peut lever une petite milice de PNJ pour une quête | 
-| 5 | Prince Territorial | Duc ou Comte puissant. Sa cour est un centre de pouvoir et de culture | Rareté : Accès aux chevaux de guerre (destriers) et acier damassé | 
-| 6 | Archonte (Empereur) | Le Roi ou l'Empereur. Pouvoir de droit divin sur des provinces entières | "Souveraineté : Peut bannir, anoblir ou modifier la coutume (loi)." | 
+| 0 | Indigent | "Errant, mendiant ou banni. Sans aucune protection seigneuriale." | 
+| 1 | Manant | Serf attaché à une terre ou vilain libre mais pauvre. Vit de la glane |  
+| 2 | Artisan / Tenancier | Possède son atelier ou une tenure solide. Paye son cens mais vit bien | 
+| 3 | Vavasseur | Petit noble ou franc-alleu. Possède une maison forte et quelques terres |
+| 4 | Châtelain | Seigneur d'une motte ou d'un château. Commande à une troupe de vassaux |  
+| 5 | Prince Territorial | Duc ou Comte puissant. Sa cour est un centre de pouvoir et de culture | 
+| 6 | Archonte (Empereur) | Le Roi ou l'Empereur. Pouvoir de droit divin sur des provinces entières | 
 
-Les avantages en jeu sont une règle optionelle.
+### Règle d'acquisition par l'Opulence
+Lorsqu'un protagoniste souhaite acquérir un objet, on compare l'Opulence requise de l'objet à l'Opulence actuelle du personnage :
+
+- Opulence du PJ supérieure à celle de l'objet : l'acquisition est aisée et sans conséquence. Le personnage obtient l'objet sans perdre de point d'Opulence.  
+- Opulence du PJ égale à celle de l'objet : l'acquisition est à la limite de ses moyens, l'achat pèse lourdement sur son train de vie, ses réserves ou son statut. 
+- Opulence du PJ inférieure à celle de l'objet : c'est hors de portée. Le personnage ne peut pas en faire l'acquisition onéreuse.  
 
 ## Fourbi
 
@@ -51,8 +56,6 @@ Le niveau d'Opulence nécessaire pour pouvoir acheter un objet sans perdre de ni
 | Porteur |  1 | Pour une monture ou un attelage, permet de transporter le ravitaillement et le fourbi de plusieurs compagnons sans épuiser les *Humeurs* (fatigue) en voyage | 
 | Distingué | 1 | Atteste du rang, de l'instruction ou de la légitimité de son porteur auprès des *Oratores* et des seigneurs (`+1` au seuil de *Verbe* ou d'autorité sociale). |
 
-
-
 Un attribut à facteur multiple compte comme autant d'attributs que son facteur. par exemple Résistante(2) compte comme 2 attributs et ne peux donc se trouver que sur des armures ayant la qualité nécessaire.
 
 ### Arsenal de l'an Mil
@@ -90,7 +93,7 @@ Chaque arme possède une **Allonge** (qui dicte l'initiative ou l'avantage de di
 | **Calotte de fer / Heaume conique à nasal** | Qualité | `2` | `3` | *Résistante(1) (2 pts)* *(protège la tête contre les coups critiques / Estours)* | Arme/Équipement de guerre (*Bellatores* / garde) |
 | **Écu renforcé / Bouclier ferré** | Qualité | `2` | `3` | *Résistante(1) (2 pts)* *(ou Parade (1) + Équilibrée (1))* | Arme/Équipement de guerre (*Bellatores*) |
 | **Broigne (cuir garni d'anneaux ou d'écailles)** | Ouvrage de Maître | `3` | `4` | *Résistante(1) (2 pts)* + *Équilibrée (1 pt)* *(protège sans la lourdeur d'un haubert complet)* | Équipement de guerre (*Vavasseur* / vétéran) |
-| **Haubert / Cotte de mailles** | Légendaire *(ou Ouvrage de Maître)* | `4` *(ou `3`)* | `5` *(ou `4`)* | *Résistante(2) (3 pts)* + *Équilibrée (1 pt)* *(absorbe 2 Touches/assaut)* | Haut statut (*Châtelain* / *Miles* fortuné) |
+| **Haubert / Cotte de mailles** | Légendaire *(ou Ouvrage de Maître)* | `4` | `5`  | *Résistante(2) (3 pts)* + *Équilibrée (1 pt)* *(absorbe 2 Touches/assaut)* | Haut statut (*Châtelain* / *Miles* fortuné) |
 
 
 ### Fourbi, Outils & Équipement de Voyage (*An Mil*)
