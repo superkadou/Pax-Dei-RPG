@@ -42,7 +42,9 @@ Plus le dé possède de faces, plus l'Aloi est ouvert ou élevé ; moins il a de
 
 | **Dé d'Aloi** | **Aloi obtenu** | **Portée de la Leçon** |
 | --- | --- | --- |
+| **2d3** | **2 à 6**| ** . ** | 
 | **1d6** | **1 à 6** | **Brute** : le hasard complet du vécu, bilan spontané ou Louange ouverte. |
+| **2d2** | **2 à 4** | ** . ** | 
 | **1d4** | **1 à 4** | **Mesurée** : jet critique (réussite ou échec), apprentissage net ou cadre solide. |
 | **1d3** | **1 à 3** | **Aiguë** : ruse qui a porté, manœuvre habile ou coup d'éclat relevé par le Maistre conteur. |
 | **1d2** | **1 à 2** | **Tranchante** : sang-froid dans l'adversité, épreuve rude ou faveur exceptionnelle du Maistre conteur. |
