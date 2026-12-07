@@ -13,9 +13,19 @@ Chaque Ordre possède une compétence passive unique qui reflète les capacites 
 | **11–12** | **Bellatores** *(Petite Noblesse / Miles)* |  ceux qui combattent | Hardiesse | Maîtrise de la présence martiale : Permet d’intimider, de mener des troupes, ou de déséquilibrer un adversaire par la ruse | 
 
 ### L'Humeur dominante
-Le moment où l'enfant pousse son premier cri sous la voûte céleste marque aussi la balance de ses fluides.
 
-La Saison fixe l'Humeur Dominante. Le Moment du jour apporte une nuance humorale secondaire ou viens renforcer l'humeur dominante.
+Dans les sociétés de l'an Mil, les naissances ne sont pas du tout réparties uniformément sur l'année. Le pic des conceptions se situe surtout au printemps et au début de l'été (mai–juin–juillet), ce qui entraîne un surplus massif de naissances à la fin de l'hiver et au printemps (février, mars, avril).
+
+Au printemps et au début de l'été, la nourriture redevient plus abondante après la soudure hivernale, les journées s'allongent, la température s'adoucit et la vitalité physiologique remonte.
+À l'inverse, la fin de l'été (août – septembre) marque souvent un creux des conceptions (et donc moins de naissances en mai–juin) : c'est le temps des moissons et des vendanges, où les corps sont épuisés par les travaux des champs et où les époux dorment peu.
+
+En outre dans les campagnes chrétiennes, l'Église interdit ou déconseille fortement les relations conjugales durant les temps de pénitence — surtout le Carême (40 jours avant Pâques, en février–mars) et l'Avent (décembre).
+On observe très nettement sur les registres anciens un effondrement des conceptions pendant le Carême (entraînant un creux des naissances en novembre–décembre) suivi d'un rebond spectaculaire juste après Pâques (avril–mai).
+
+Les mariages étaient interdits en temps clos (Carême et Avent) et évités pendant les gros travaux d'été. On se mariait massivement en janvier–février (avant le Carême) et en novembre (après les récoltes), ce qui créait des vagues de premières naissances 9 à 10 mois plus tard.
+
+Le moment où l'enfant pousse son premier cri sous la voûte céleste marque aussi la balance de ses fluides.  
+La Saison fixe l'Humeur Dominante. Le Moment du jour apporte une nuance humorale secondaire ou viens renforcer l'humeur dominante.  
 
 | Jet (1d6) | Saison de Naissance | Moment de l'Accouchement | Tempérament natif | Humeur Dominante | Organe Lié | 
 | --- | --- | --- | --- | --- | --- |
@@ -23,6 +33,9 @@ La Saison fixe l'Humeur Dominante. Le Moment du jour apporte une nuance humorale
 | **3** | **Été** | **Matin** | **Colérique** | **Bile Jaune** | Foie | 
 | **4** | **Automne** | **Crépuscule** | **Mélancolique** | **Bile Noire** | Rate | 
 | **5 – 6** | **Hiver** | **Soir / Nuit** | **Flegmatique** | **Phlegme** | Cerveau | 
+
+L'Humeur dominante permet d'augmenter sa jauge de l'Humeur associée de +1 avant de tomber en dyscrasie.  
+La nuance humorale permet de faire appel une et une seule fois par jour à ses Humeurs "gratuitement" au cours d'une scène se déroulant pendant la période du jour concernée. 
 
 ### La Fratrie & Le Rang
 
