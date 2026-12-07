@@ -1,7 +1,7 @@
-## 1. Le nom unique (Le nom de baptême)
+## 1. Le nom de baptême
 On portait un seul nom, souvent d'origine germanique (comme *Bernard*, *Robert*, *Richard*) ou biblique (*Jean*, *Pierre*). Mais avec l'explosion démographique, il y avait trop de "Jean" dans le même village.
 
-## 2. Le surnom de distinction (L'ancêtre du nom de famille)
+## 2. Le surnom de distinction, ancêtre du nom de famille
 Pour différencier les individus, on ajoutait un epithète qui n'était **pas encore héréditaire**. Si Jean le menuisier avait un fils nommé Robert qui devenait forgeron, le fils ne s'appelait pas Jean. On utilisait quatre types de distinctions :
 
 * **La Filiation :** "Jean, fils de Robert" (*Johannes filius Roberti*).
