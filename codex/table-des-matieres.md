@@ -10,6 +10,7 @@
 * ### [Des Rixes et Querelles](https://github.com/superkadou/sous-les-cendres-RPG/blob/main/codex/combat.md)
 * ### [Des Estours, Coups & Grièves Blessures](https://github.com/superkadou/sous-les-cendres-RPG/blob/main/codex/sante-guerison.md)
 * ### [De l'Acquest d'Honneur & de Leçons](https://github.com/superkadou/sous-les-cendres-RPG/blob/main/codex/lecons.md)
+* ### [Les Chemins de l'An Mil](https://github.com/superkadou/Pax-Dei-RPG/blob/main/codex/voyage.md)
 
 ## Livre deuxième : De la Naissance des Braves & Hardis
 * ### [Du Nom, de la Lignée & de la Vacation](https://github.com/superkadou/sous-les-cendres-RPG/blob/main/assets/monde-contexte-social.md)
