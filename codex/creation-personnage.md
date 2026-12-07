@@ -103,70 +103,61 @@ Avant de finaliser sa fiche, le joueur a le droit d'enlever 1 point dans une car
 
 Le Maistre conteur peux tout à fait accepter que ses joueurs qui le désirent choisissent dans les tables de créations plutôt que tirer les dés. Il est seul Maistre à bord de sa geste après tout.
 
-### Le nom
+Voici une proposition pour intégrer et étoffer cette sous-section **Le Nom** dans le chapitre de **Création des personnages** : on conserve l'esprit de ton texte d'origine, on l'articule avec l'épithète de départ à **1** (limitée à la communauté natale) et l'échelle de Renommée de **0 à 6**, puis on classe les prénoms par origine pour aider le joueur à ancrer son personnage dans l'an Mil.
 
-Pour différencier les individus, on ajoutait au [prénom](https://github.com/superkadou/sous-les-cendres-RPG/blob/main/assets/monde-noms.md) un qualificatif qui n'était **pas encore héréditaire**. On utilisait quatre types de distinctions :
+---
 
-* **La Filiation :** "Jean, fils de Robert".
-* **Le Métier :** "Pierre le Charpentier", "Guillaume le Berger".
-* **La Provenance Géographique :** "Thomas du Pont", "Arnaud de la Forêt", "Marie de Montfort".
-* **Le Caractère Physique ou Moral :** "Le Pauvre", "le Grand", "le Roux", "le Hardi".
+### Le Nom & l'Épithète
 
-Ces qualificatifs ne sont pas de simples ornements : ils peuvent influencer la façon dont les autres perçoivent ton personnage, ou même ouvrir des opportunités narratives (un surnom comme "le Hardi" peut inspirer des quêtes liées à la bravoure, tandis que "le Roux" pourrait attirer des regards suspicieux dans un village superstitieux). Alors n'hésite surtout pas a faire un effort pour trouver un nom totalemetn adapté !
+Autour de l'an Mil, nul ne porte de patronyme héréditaire figé : chacun est désigné par son **prénom** suivi d'un **qualificatif (ou épithète)** qui résume ce qui le distingue aux yeux des autres.
 
-Exemples de prénoms masculins :
-* Adalbert
-* Aldric
-* Ansegisel
-* Bernard
-* Childebert
-* Clovis
-* Dagobert
-* Eudes
-* Godefroy
-* Gérard
-* Gislebert
-* Hildebert
-* Hugues
-* Lothaire
-* Pépin
-* Ragenold
-* Rainfroy
-* Richard
-* Robert
-* Thierry
-* Guido
-* Charles
-* Hludowig
-* Arnoul
-* Bérenger
+À la création, un gueux commence avec une épithète simple — souvent neutre ou liée à son métier — dotée d'une valeur de **1**, ce qui signifie qu'il est reconnu au sein de sa **communauté natale** (son village, son bourg, son atelier ou sa paroisse d'origine) mais encore inconnu ou anonyme plus loin. Par la suite, la Renommée évolue sur une échelle de **0 à 6**, et des actes marquants ou des serments peuvent faire naître une nouvelle épithète imposée par la rumeur.
 
-Exemples de prénoms féminins :
-* Adélaïde
-* Aldane
-* Bertrade
-* Clotilde
-* Ermentrude
-* Gisèle
-* Hildegarde
-* Ingeltrude
-* Matilde
-* Richilde
-* Agnès
-* Aliénor
-* Béatrice
-* Clémence
-* Ersende
-* Hélène
-* Hersende
-* Judith
-* Mahaut
-* Odile
-* Aude
-* Berthe
-* Emma
-* Gerberge
-* Théodrade  
+On distingue généralement quatre grandes familles d'épithètes non héréditaires :
+
+* **La Filiation** : *« Jean, fils de Robert »*, *« Agnès fille d'Hugues »*.
+* **Le Métier** : *« Pierre le Charpentier »*, *« Guillaume le Berger »*, *« Marthe la Fileuse »*.
+* **La Provenance géographique** : *« Thomas du Pont »*, *« Arnaud de la Forêt »*, *« Marie de Montfort »*.
+* **Le Caractère physique ou moral** : *« le Pauvre »*, *« le Grand »*, *« le Roux »*, *« le Hardi »*, *« le Sage »*.
+
+Ces qualificatifs ne sont pas de simples ornements : ils orientent le regard des *Gens de la Geste*, peuvent ouvrir des pistes de chronique ou peser dans les échanges selon les croyances et les usages locaux (un surnom comme *« le Hardi »* attire l'attention des hommes d'armes ou appelle des épreuves de bravoure, tandis que *« le Roux »* ou *« de la Source »* peut susciter la méfiance ou la curiosité selon le milieu). Choisis un nom qui raconte déjà un bout de ton histoire !
+
+---
+
+### Exemples de prénoms par origine
+
+#### Liés au christianisme (saints, Écritures, culte des martyrs & des confesseurs)
+
+* **Masculins** : Bernard, Gérard, Martin, Michel, Pierre, Paul, Jean, Étienne, Laurent, Nicolas, Thomas, André, Matthieu, Luc, Antoine, Benoît, Julien, Denis, Maurice, Christophe.
+* **Féminins** : Agnès, Clémence, Hélène, Judith, Marie, Marthe, Madeleine, Marguerite, Catherine, Cécile, Lucie, Jeanne, Élisabeth, Anne, Thècle, Geneviève, Foy, Véronique.
+
+#### Liés aux vieilles croyances, aux traditions & au merveilleux
+
+* **Masculins** : Loup (*Lupus*, très fréquent et vénéré chez les saints), Ours (*Ursus*), Corbeau, Faucon, Aigle, Merlin, Morgan, Taran, Bran, Dagda, Léo / Léopard.
+* **Féminins** : Morgane, Viviane, Mélusine, Fée, Ondine, Rosemonde, Brighide / Brigid, Aurore, Lune, Étoile, Sylvanne, Guenièvre.
+
+#### Liés aux origines germaniques, franques & saxonnes
+
+* **Masculins** : Adalbert, Aldric, Ansegisel, Arnoul, Bérenger, Charles, Childebert, Clovis, Dagobert, Eudes, Gislebert, Godefroy, Guido, Hildebert, Hludowig, Hugues, Lothaire, Pépin, Ragenold, Rainfroy, Richard, Robert, Thierry.
+* **Féminins** : Adélaïde, Aldane, Aude, Berthe, Bertrade, Clotilde, Emma, Ermentrude, Ersende, Gerberge, Gisèle, Hersende, Hildegarde, Ingeltrude, Mahaut, Matilde, Odile, Richilde, Théodrade.
+
+#### Liés à d'autres traditions & régions (celtique, nordique, méditerranéen / latin)
+
+* **Celtiques & bretons** : *Masculins :* Alan, Conan, Riwal, Judicaël, Ronan, Yvon, Gwenaël. *Féminins :* Enora, Guenola, Iseult, Ninon, Aziliz, Morgana.
+* **Nordiques & scandinaves** *(présents par les raids, l'installation en Normandie ou le commerce)* : *Masculins :* Rollon, Harald, Olaf, Thorstein, Sven, Erik, Sigurd. *Féminins :* Astrid, Freya, Ragnhild, Signe, Tova, Gudrun.
+* **Latins & méditerranéens** : *Masculins :* Raimond, Guilhem, Alphonse, Rodrigue, Ambroise, Grégoire, Valentin, Victor. *Féminins :* Béatrice, Constance, Aliénor, Yolande, Sibylle, Bérengère.
+
+---
+
+### Épithètes courantes pour démarrer (Renommée 1)
+
+| Catégorie | Exemples d'épithètes | Nuance en jeu |
+| --- | --- | --- |
+| **Métier** | *le Forgeron*, *le Charpentier*, *le Berger*, *le Meunier*, *le Tisserand*, *le Clerc*, *le Botteleur* | Donne une utilité concrète et une place claire dans le bourg ou la communauté de métier. |
+| **Provenance** | *du Gué*, *de la Combe*, *du Pont*, *de la Forêt*, *du Val*, *de la Côte* | Rappelle d'où l'on vient ; peut servir de repère ou d'indice sur les coutumes locales. |
+| **Filiation** | *fils de… / fille de…* | Raccroche à une famille connue du village, pour le meilleur ou pour le pire. |
+| **Trait / Allure** | *le Grand*, *le Petit*, *le Roux*, *le Brun*, *le Borgne*, *le Prompt*, *le Paisible* | Façonne la première impression physique ou tempéramentale auprès des gens du coin. |
+
 
 ---
 
