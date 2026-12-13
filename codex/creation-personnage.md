@@ -112,11 +112,161 @@ Avant de finaliser sa fiche, le joueur a le droit d'enlever 1 point dans une car
 - Le plancher de 1 : Aucune caractéristique ne peut descendre en dessous de 1.
 - Le plafond de 6 : Aucune caractéristique ne peux dépasser 6.
 
-### Alternative
+### Alternative narrative 
+
+### 1. La place dans l'ordre des hommes
+
+Autour de l'an Mil, la société se pense selon un ordre voulu par Dieu et les coutumes : ceux qui prient et disent la parole sacrée, ceux qui portent les armes et tiennent la terre, et ceux qui travaillent, façonnent et nourrissent le monde. Dès le berceau, cette appartenance dessine l'espace où l'on se tient et la façon dont on pèse sur autrui.
+
+**À quel Ordre appartient le protagoniste ?**
+
+* **Les *Bellatores* (ceux qui combattent, du châtelain au *miles*) :** L'enfant grandit au milieu du fer, des chevaux, des serments d'armes ou de la garde d'une place. Il s'affirme par la prestance et l'ascendant : il reçoit la compétence passive **Hardiesse** (présence martiale, intimidation, commandement de troupes ou ruse de confrontation).
+* **Les *Oratores* (ceux qui parlent, du clerc rural à l'abbaye) :** L'enfant est élevé à l'ombre d'un clocher, d'une chapelle ou d'un cloître, où la parole engage l'âme et le ciel. Il maîtrise la langue de la foi et du serment : il reçoit la compétence passive **Verbe** (maîtrise des mots sacrés, bénédictions, malédictions ou persuasion par la foi).
+* **Les *Laboratores* (ceux qui travaillent, paysans, artisans et gens de métier) :** L'enfant vient de la terre, de l'atelier ou des chemins de labeur, là où chaque chose se gagne à la sueur et à l'ingéniosité. Il sait faire avec ce qu'il a sous la main : il reçoit la compétence passive **Prudhomie** (sagesse populaire, débrouillardise et opiniâtreté face aux épreuves).
+
+---
+
+### 2. L'instant de la venue au monde
+
+Les saisons de l'an Mil ne coulent pas d'un trait égal : le froid de l'hiver, la soudure ou le renouveau du printemps, l'ardeur des étés, l'abondance des récoltes ou des vendanges, ainsi que les temps clos comme le Carême et l'Avent, marquent les corps et les naissances. L'heure du jour où l'enfant pousse son premier cri scelle également l'équilibre de ses humeurs.
+
+**Quand le protagoniste pousse-t-il son premier cri ?**
+
+* **Au printemps, à l'aube :** La lumière neuve accompagne ses premiers souffles sous un ciel clair. Son tempérament est **Sanguin**, son Humeur dominante est le **Sang** (lié au **Cœur**), ce qui augmente de **`+1`** sa jauge de cette Humeur avant de tomber en *dyscrasie*, et l'aube lui offre une nuance humorale permettant un appel gratuit par jour à ses Humeurs durant une scène matinale.
+* **En été, au matin :** La chaleur monte vite sur le monde et trempe son caractère d'une ardeur vive. Son tempérament est **Colérique**, son Humeur dominante est la **Bile Jaune** (liée au **Foie**, **`+1`** de jauge avant *dyscrasie*), et le matin lui accorde sa nuance humorale pour un appel gratuit quotidien à ses Humeurs lors d'une scène du matin.
+* **En automne, au crépuscule :** Les feuilles tombent et l'ombre s'allonge sur les chemins quand il paraît au jour. Son tempérament est **Mélancolique**, son Humeur dominante est la **Bile Noire** (liée à la **Rate**, **`+1`** de jauge avant *dyscrasie*), et le crépuscule lui ouvre une nuance humorale pour un appel gratuit par jour à ses Humeurs au cours d'une scène vespérale.
+* **En hiver, au soir ou dans la nuit :** Le froid et le silence de la nuit enveloppent sa naissance. Son tempérament est **Flegmatique**, son Humeur dominante est le **Phlegme** (lié au **Cerveau**, **`+1`** de jauge avant *dyscrasie*), et le soir ou la nuit lui confère sa nuance humorale pour un appel gratuit quotidien à ses Humeurs pendant une scène nocturne.
+
+---
+
+### 3. La place au sein de la fratrie
+
+Dans une maison, un domaine ou une famille de métier, l'ordre des naissances décide de l'héritage, des attentes et des regards que l'on porte sur chacun.
+
+**Quelle est la place du protagoniste dans la fratrie ?**
+
+* **L'aîné(e) (*l'Héritier*) :** Premier-né ou première-née, il porte tôt le poids de la suite et de la représentation familiale, sans modificateur chiffré particulier à ce stade.
+* **Le/la cadet(te) (*le Bachelier*) :** Venu après l'aîné, il trouve sa place dans l'ombre ou dans les marges de la maison, sans modificateur chiffré particulier à ce stade.
+* **Le/la bâtard(e) (*l'Illégitime*) :** Né hors mariage ou hors légitimité, il doit se faire reconnaître autrement que par le droit du sang ; cette condition particulière lui accorde **`+1` d'Humeur**.
+
+---
+
+### 4. L'élan naturel de l'esprit et du geste
+
+Avant même qu'un maître ne lui impose une tâche, l'enfant montre déjà vers quoi penche son naturel : le goût de façonner, d'agir et de lier, ou celui de comprendre, de retenir et d'interpréter.
+
+**Quelle est la Vocation naturelle du protagoniste ?**
+
+* **Les Arts :** L'enfant apprend par le geste, la pratique, l'adresse manuelle ou le jeu des rapports humains. Cette inclination favorise **Foie** et **Rate**.
+* **Les Savoirs :** L'enfant se tourne vers la lettre, la mémoire, l'observation, la parole ou l'étude. Cette inclination favorise **Cerveau** et **Cœur**.
+
+---
+
+### 5. Les premières années d'apprentissage
+
+Vient le temps où l'enfant n'est plus seulement un nourrisson, mais un jeune être mis à l'épreuve d'une règle, d'un entraînement ou d'un travail quotidien selon l'Ordre où il est né.
+
+**Quelle éducation de jeunesse forge le protagoniste ?**
+
+* **Si l'Ordre est *Bellatores* :**
+* *Maniement des Armes lourdes :* Il sue sous la lance, le bouclier et le corps-à-corps (**+1 Foie**).
+* *Chasse & Vénerie :* Il apprend la piste en forêt, les chiens, la monture rapide et l'esquive (**+1 Rate**).
+* *Stratégie & Fortifications :* Il observe la garnison, les remparts et la lecture du terrain (**+1 Cerveau**).
+* *Éducation Courtoise :* Il s'initie à l'héraldique, au chant, aux usages et à l'honneur (**+1 Cœur**).
+* *Entraînement de la Paferie :* Il affronte les durs travaux équestres et le soin des destriers (**+1 Foie** ou **+1 Rate** au choix).
+* *Vie de la Cour Seigneuriale :* Il écoute les plaidoiries, la coutume et les accords entre vassaux (**+1 Cerveau** ou **+1 Cœur** au choix).
+
+
+* **Si l'Ordre est *Oratores* :**
+* *Discipline de la Règle :* Il connaît l'austérité monastique, le labeur de la terre et la mortification (**+1 Foie**).
+* *Jardin des Simples :* Il cueille avec soin les plantes médicinales, prépare les baumes et cultive la précision (**+1 Rate**).
+* *Scriptorium & Copie :* Il se penche sur le latin, la calligraphie, l'enluminure et les Écritures (**+1 Cerveau**).
+* *Chant Choral & Liturgie :* Il donne sa voix aux offices, aux psaumes, aux prières et à la ferveur (**+1 Cœur**).
+* *Servitude Monastique :* Il porte les lourdes charges, l'eau et le bois pour la communauté (**+1 Foie** ou **+1 Rate** au choix).
+* *École Paroissiale / Catéchisme :* Il s'exerce aux débats simples et à l'explication des textes sacrés (**+1 Cerveau** ou **+1 Cœur** au choix).
+
+
+* **Si l'Ordre est *Laboratores* :**
+* *Grands Défrichements :* Il abat les arbres, dessouche et ouvre les clairières à force de bras (**+1 Foie**).
+* *Atelier & Bricolage :* Il manie les outils, répare les engins agricoles et fouille avec adresse (**+1 Rate**).
+* *Enfant de l'Échoppe :* Il apprend les chiffres, la pesée des denrées et le compte des pièces (**+1 Cerveau**).
+* *Vie de Village & Veillées :* Il garde les récits oraux, les contes, la ferveur et l'entraide du lieu (**+1 Cœur**).
+* *Rude Labeur des Champs :* Il traverse moissons, vendanges et labours qui éprouvent le corps (**+1 Foie** ou **+1 Rate** au choix).
+* *Débrouillardise Marchande :* Il négocie sur les foires, use de son bagout et observe les gens (**+1 Cerveau** ou **+1 Cœur** au choix).
+
+
+
+---
+
+### 6. L'état de vie et le métier
+
+Devenu adulte ou entré dans son office, le protagoniste occupe désormais une fonction reconnue au sein de son Ordre, avec ses outils, ses armes ou ses insignes, et la manière particulière dont il s'y est illustré.
+
+**Quel métier exerce le protagoniste à l'âge d'homme ?**
+
+* **Si l'Ordre est *Bellatores* :**
+* *Miles (Troupe de choc) [Art] :* Combattant de première ligne équipé d'une brogne en cuir, d'une lance, d'une épée courte et d'un destrier de combat ; il s'est forgé en **Force** (+1 Foie, +1 Rate) ou en **Tactique** (+1 Foie, +1 Cerveau).
+* *Routier / Sergent [Art] :* Homme d'armes aguerri muni d'une hache de guerre, d'un bouclier en amande et d'une calotte de fer ; il a gagné l'étoffe de **Vétéran** (+2 Foie) ou d'**Aguerri** (+1 Foie, +1 Rate).
+* *Châtelain / Bailli [Savoir] :* Officier de garde et de justice doté du sceau du château, d'un cor de guerre et du droit de justice ; il s'illustre en **Meneur** (+1 Cœur, +1 Cerveau) ou en **Administrateur** (+1 Cerveau, +1 Rate).
+* *Viguier / Capitaine [Savoir] :* Chef de poste ou de garnison tenant les clés de la garnison et le registre des redevances ; il agit en **Stratège** (+2 Cerveau) ou en **Incorruptible** (+1 Cerveau, +1 Cœur).
+
+
+* **Si l'Ordre est *Oratores* :**
+* *Moine Bâtisseur [Art] :* Religieux qui élève les murs et les charpentes avec outils de taille/charpente, corde à nœuds et bure grossière ; il a développé le talent de **Charpentier** (+1 Foie, +1 Rate) ou d'**Architecte** (+1 Foie, +1 Cerveau).
+* *Frère Herbiste [Art] :* Soignant des simples muni d'une sacoche de remèdes, d'un mortier, de baumes et de cautères ; il s'est formé comme **Apothicaire** (+1 Rate, +1 Cerveau) ou **Soignant** (+1 Rate, +1 Cœur).
+* *Moine Copiste [Savoir] :* Gardien des livres travaillant avec plumes, encre, parchemin et évangéliaire en latin ; il s'est affirmé en **Érudit** (+2 Cerveau) ou en **Enlumineur** (+1 Cerveau, +1 Rate).
+* *Prêtre de Paroisse [Savoir] :* Pasteur des âmes locales portant croix de procession, relique mineure et goupillon ; il se distingue comme **Guide Moral** (+1 Cœur, +1 Cerveau) ou **Orateur** (+2 Cœur).
+
+
+* **Si l'Ordre est *Laboratores* :**
+* *Fèvre / Forgeron [Art] :* Maître du feu équipé d'un marteau de forge, d'un tablier en cuir et de tenailles ; il a acquis la carrure d'**Athlète** (+2 Foie) ou le savoir-faire d'**Orfèvre / Métilleur** (+1 Foie, +1 Rate).
+* *Bûcheron / Défricheur [Art] :* Travailleur des bois armé d'une grande hache d'abattage, d'un pieu ferré et d'une pierre à aiguiser ; il s'est trempé en **Robuste** (+1 Foie, +1 Rate) ou en **Ténace** (+1 Foie, +1 Cœur).
+* *Intendant Domanial [Savoir] :* Gestionnaire des biens disposant de tablettes de cire, des clés des granges et d'un livre de comptes ; il excelle en **Comptable** (+2 Cerveau) ou en **Régisseur** (+1 Cerveau, +1 Foie).
+* *Colporteur / Marchand [Savoir] :* Voyageur des routes et des marchés muni d'une mule de somme, d'une balance de précision et d'une bourse de deniers ; il s'est imposé comme **Charismatique** (+1 Cœur, +1 Cerveau) ou **Voyageur** (+1 Cœur, +1 Rate).
+
+
+---
+
+### 7. La tension entre l'appel et la charge
+
+Il arrive que le chemin imposé par la nécessité, la famille ou le seigneur ne réponde pas à ce que le cœur appelait au départ : l'homme de savoir se retrouve plié à l'ouvrage manuel, ou l'esprit tourné vers les arts se voit enfermé dans un office d'écriture ou de charge.
+
+**Le métier imposé contrarie-t-il la Vocation première du protagoniste ?**
+
+* **Si le métier et la vocation s'accordent :** L'histoire suit son fil sans cette fracture intérieure, et le protagoniste conserve l'équilibre de son tempérament initial.
+* **Si le métier contrarie la vocation (*Art* contre *Savoirs*, ou *Savoir* contre *Arts*) :** Le protagoniste connaît un **Destin Contrarié** qui nourrit sa tension intérieure : il gagne **`+2` dans ses réserves d'Humeurs**, et son récit prend l'une des deux couleurs suivantes :
+* *L'Amertume :* Le personnage garde en mémoire ce qu'il aurait dû accomplir ; sombre, attentif et lucide, il juge le monde d'un œil critique, et son Humeur dominante devient **Biliaire** *(Bile Jaune)*.
+* *La Résignation :* Le personnage encaisse l'écart sans plainte inutile ; d'un calme stoïque, rien ne le déstabilise et il remplit son office jusqu'au bout, et son Humeur dominante devient **Phlegmatique** *(Phlegme)*.
+
+
+
+---
+
+### 8. Le nom que l'on porte parmi les siens
+
+À l'époque de la geste, nul ne porte un nom de famille figé comme un blason immuable : on est reconnu par son prénom et par un qualificatif qui dit d'où l'on vient, ce qu'on fait, de qui l'on descend ou quel trait marque sa personne aux yeux des proches.
+
+**Quel nom et quelle épithète porte le protagoniste au départ ?**
+
+* **Par la filiation :** Désigné par le lien à son père ou à sa mère (*Jean, fils de Robert*, *Agnès fille d'Hugues*), il ancre son nom dans la parentèle connue du lieu, avec une **Épithète active de Renommée `1**` (connu dans sa communauté natale, inconnu ailleurs).
+* **Par le métier :** Nommé d'après son ouvrage ou sa fonction (*Pierre le Charpentier*, *Guillaume le Berger*, *Marthe la Fileuse*), il porte une **Épithète active de Renommée `1**` qui le situe aussitôt auprès de son bourg ou de son corps de métier.
+* **Par la provenance :** Rattaché à un lieu ou un repère géographique (*Thomas du Pont*, *Arnaud de la Forêt*, *Marie de Montfort*), il arbore une **Épithète active de Renommée `1**` qui rappelle ses origines et les usages de sa terre.
+* **Par un trait physique ou moral :** Distingué par son allure ou son caractère (*le Grand*, *le Roux*, *le Hardi*, *le Sage*, *le Pauvre*), il reçoit une **Épithète active de Renommée `1**` qui colore d'emblée la première impression qu'il laisse chez les siens.
+
+---
+
+### 9. L'éveil de la volonté propre
+
+Même pétri par sa naissance, son milieu, ses épreuves et son nom, l'homme garde une part de liberté avant d'entrer dans la chronique et de voir se fixer l'assise de ses Humeurs.
+
+**Comment le protagoniste achève-t-il de façonner sa fiche avant le premier chapitre de la geste ?**
+
+* **En ajustant son score d'Humeur :** Il établit son score de base d'Humeur à hauteur de la **valeur maximale de ses Organes**, puis y ajoute les bonus acquis durant son parcours (naissance, fratrie, *Destin Contrarié*).
+* **En exerçant son Libre arbitre :** Il peut retirer **`1` point** à une caractéristique de son choix pour en ajouter **`1`** à une autre, à condition de respecter le **plancher de `1**` et le **plafond de `6**` pour chaque caractéristique.
+
+###  Alternative libre
 
 Le Maistre conteur peux tout à fait accepter que ses joueurs qui le désirent choisissent dans les tables de créations plutôt que tirer les dés. Il est seul Maistre à bord de sa geste après tout.
-
-Voici une proposition pour intégrer et étoffer cette sous-section **Le Nom** dans le chapitre de **Création des personnages** : on conserve l'esprit de ton texte d'origine, on l'articule avec l'épithète de départ à **1** (limitée à la communauté natale) et l'échelle de Renommée de **0 à 6**, puis on classe les prénoms par origine pour aider le joueur à ancrer son personnage dans l'an Mil.
 
 ---
 
