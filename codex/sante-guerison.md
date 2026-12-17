@@ -71,38 +71,3 @@ Une fois par jour, un participant a une jouste sociale peux clarifier son esprit
 | **Jeûne et prière** | Toutes | 1 semaine | 1 Virtus (foi) | Verbe (5) | -1 Plaie/jour (max 3) | 5% de vision divine (bonus narratif) |
 | **Bénédicxtion** | Estours & Plies | | | | | |
 
-### **X. Eucrasie et Dyscrasie**
-
-L'Eucrasie représente l'équilibre, l'état idéal de l'être humain. La Dyscrasie n'est point une maladie, mais le terreau où les maladies prennent racine. Un corps désaccordé résiste moins aux blessures, aux fièvres, aux poisons et aux rigueurs du monde. Aussi le Maistre des Contes est-il libre d'y voir l'origine de bien des maux, selon les croyances des hommes et le jugement du récit.
-
-A chaque fois que la jauge d'Humeur associée à un Organe dépasse la valeur nominale de l'Organe en question le personnage entre en Dyscrasie et déclenche un effet lié à l'Humeur le déclenchant.
-Par ailleurs le Maistre des conteurs dispose de toute licence pour aggraver certaines circonstances s'il le souhaite.
-
-* Table des afflictions humorales  
-  
-| **Humeur** | **Organe** | **Dyscrasie** |
-| --- | --- | --- |
-| **Sang** |  Cœur |  Fièvre, saignements, excès de joie | 
-| **Bile jaune** | Foie | Colère, ulcères, jaunisse | 
-| **Bile noire** | Rate | Dépression, peurs, insomnies | 
-| **Phlegme** | Cerveau | Léthargie, toux, obésité | 
-
-### **X. Récupération**
-
-Le seul moyen de soigner une dyscrasie est de rééquilibrer les humeurs en regagnant des point d'humeur et en diminuant les jauges . Le repos permet de régénérer la réserve générale d'Humeur en purifiant et en rééquilibrant les fluides du corps. 
-
-Une nuit de sommeil complète (sans interruption majeure) permet de retirer 1 point d'Humeur de chaque jauge. Un repos court d'une heure environ permet de retirer 1 point d'une jauge d'Humeur au choix du joueur.
-Si le personnage consomme ou applique juste avant ou s'entoure pendant son repos d'éléments associés à une Humeur (plantes, cataplasmes, boissons, rites, objets d'affinité), il accélère alors son rééquilibrage à raison de +1 point supplémentaire.
-
-Limite : La récupération est plafonnée à 5 points d'Humeur maximum par nuitée (1 point pour chacune des 4 Humeurs, plus une Humeur via ses correspondances affinitaires).
-
-* Table des correspondances humorales
-  
-| **Humeur** | **Plantes** | **Materiaux et objets** |
-| --- | --- | --- | 
-| **Sang** |  Roses, vin rouge, cannelle, grenade, piment, guimauve | Cuivre, rubis, sang de dragon (résine), corail, étoffes rouges, clochettes |
-| **Bile jaune** | Chardon-Marie, absinthe, romarin, pissenlit, moutarde, achillée millefeuille | Or, topaze, soufre, armes en acier, étoffes jaunes |
-| **Bile noire** | Sauge, lavande, camomille, myrrhe, belladone, jusquiame, armoise | Plomb, onyx, ébène, miroirs noirs, encens noir, parchemins de peau de bouc |
-| **Phlegme** | Menthe, guimauve, saule, lotier, valériane, mélisse, tilleul | Argent, cristal de roche, étain, soie, perles, coupes en étain, eau de source |
-
-
