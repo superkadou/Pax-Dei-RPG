@@ -1,4 +1,4 @@
-## **II Confrontations**
+## **Rixes et querelles**
 
 Les confrontations se déroulent en une succession d'Assauts, des séquences actives de quelques secondes où chaque combattant tente de porter un coup décisif tout en évitant les attaques ennemies. Le système repose sur un jet de dés simple et une comparaison des résultats, sans manœuvres tactiques complexes, afin de privilégier le récit et l’immersion. Le Conteur peut accorder des bonus ou des malus à son gré pour récompenser un plan habile ou une description particulièrement épique.
 
