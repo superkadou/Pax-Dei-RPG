@@ -7,7 +7,7 @@
 
 ## Livre premier: L’Ordre du Ieu et des Faicts
 * ### [De la résolution des actes et entreprises](https://github.com/superkadou/sous-les-cendres-RPG/blob/main/codex/actes-entreprises.md)
-* ### [Des rixes et querelles](https://github.com/superkadou/sous-les-cendres-RPG/blob/main/codex/combat.md)
+* ### [Des rixes et querelles](https://github.com/superkadou/Pax-Dei-RPG/blob/main/codex/combat.md)
 * ### [Des plies, estours et grièves blessures](https://github.com/superkadou/sous-les-cendres-RPG/blob/main/codex/sante-guerison.md)
 * ### [Des maladies et de la dyscrasie](https://github.com/superkadou/Pax-Dei-RPG/blob/main/codex/dyscrasie.md)
 * ### [De l'acquest d'honneur & de leçons](https://github.com/superkadou/sous-les-cendres-RPG/blob/main/codex/lecons-honneur.md)
