@@ -1,23 +1,24 @@
 # Codex des règles
 ## Prologue
-* ### [Saluations & Bienuignance](https://github.com/superkadou/sous-les-cendres-RPG/blob/main/codex/prologue.md)
+* ### [Saluations et bienuignance](https://github.com/superkadou/sous-les-cendres-RPG/blob/main/codex/prologue.md)
 * ### [De ce qu’est le Ieu de Parole](https://github.com/superkadou/sous-les-cendres-RPG/blob/main/codex/prologue.md)
-* ### [Mon Intention & Devisement](https://github.com/superkadou/sous-les-cendres-RPG/blob/main/codex/prologue.md)
-* ### [Du Harnois pour bien ouyr de ces contes](https://github.com/superkadou/sous-les-cendres-RPG/blob/main/codex/prologue.md)
+* ### [Mon intention et devisement](https://github.com/superkadou/sous-les-cendres-RPG/blob/main/codex/prologue.md)
+* ### [Du harnois pour bien ouyr de ces contes](https://github.com/superkadou/sous-les-cendres-RPG/blob/main/codex/prologue.md)
 
 ## Livre premier: L’Ordre du Ieu et des Faicts
-* ### [De la Résolution des Actes & Entreprises](https://github.com/superkadou/sous-les-cendres-RPG/blob/main/codex/actes-entreprises.md)
-* ### [Des Rixes et Querelles](https://github.com/superkadou/sous-les-cendres-RPG/blob/main/codex/combat.md)
-* ### [Des Estours, Coups & Grièves Blessures](https://github.com/superkadou/sous-les-cendres-RPG/blob/main/codex/sante-guerison.md)
-* ### [De l'Acquest d'Honneur & de Leçons](https://github.com/superkadou/sous-les-cendres-RPG/blob/main/codex/lecons-honneur.md)
-* ### [Les Chemins de l'An Mil](https://github.com/superkadou/Pax-Dei-RPG/blob/main/codex/voyage.md)
+* ### [De la résolution des actes et entreprises](https://github.com/superkadou/sous-les-cendres-RPG/blob/main/codex/actes-entreprises.md)
+* ### [Des rixes et querelles](https://github.com/superkadou/sous-les-cendres-RPG/blob/main/codex/combat.md)
+* ### [Des Plies, Estours et Grièves Blessures](https://github.com/superkadou/sous-les-cendres-RPG/blob/main/codex/sante-guerison.md)
+* ### [Des maladies et de la dyscrasie](https://github.com/superkadou/Pax-Dei-RPG/blob/main/codex/dyscrasie.md)
+* ### [De l'acquest d'honneur & de leçons](https://github.com/superkadou/sous-les-cendres-RPG/blob/main/codex/lecons-honneur.md)
+* ### [Les chemins de l'An Mil](https://github.com/superkadou/Pax-Dei-RPG/blob/main/codex/voyage.md)
 
 ## Livre deuxième : De la Naissance des Braves & Hardis
-* ### [Du Nom, de la Lignée & de la Vacation](https://github.com/superkadou/sous-les-cendres-RPG/blob/main/assets/monde-contexte-social.md)
-* ### [Des Organes & des Quatre Humeurs](https://github.com/superkadou/sous-les-cendres-RPG/blob/main/codex/organes-humeurs.md)
-* ### [De l'Opulence & du Fourbi des Braves](https://github.com/superkadou/sous-les-cendres-RPG/blob/main/codex/opulence-fourbi.md)
-* ### [Des Traits, Façons & Singularités](https://github.com/superkadou/sous-les-cendres-RPG/blob/main/codex/creation-personnage-details-narratifs.md)
-* ### [L'Ordre des Faits pour Créer un Brave](https://github.com/superkadou/sous-les-cendres-RPG/blob/main/codex/creation-personnage.md)
+* ### [Du Nom, de la Lignée & de la vacation](https://github.com/superkadou/sous-les-cendres-RPG/blob/main/assets/monde-contexte-social.md)
+* ### [Des organes et Humeurs](https://github.com/superkadou/sous-les-cendres-RPG/blob/main/codex/organes-humeurs.md)
+* ### [De l'opulence et du fourbi des braves](https://github.com/superkadou/sous-les-cendres-RPG/blob/main/codex/opulence-fourbi.md)
+* ### [Des traits, façons & singularités](https://github.com/superkadou/sous-les-cendres-RPG/blob/main/codex/creation-personnage-details-narratifs.md)
+* ### [L'ordre des faits pour créer un brave](https://github.com/superkadou/sous-les-cendres-RPG/blob/main/codex/creation-personnage.md)
 * ### [Chronique d'un Hardi : "Aldebert le simplet"](https://github.com/superkadou/sous-les-cendres-RPG/blob/main/codex/exemple-aldebert.md)
 
 ## Livre troisième : Les Secrets du Maistre des contes
